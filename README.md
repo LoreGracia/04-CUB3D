@@ -70,6 +70,24 @@ Make sure you have the following installed:
 - **Rotation**: Move the mouse to rotate the player's view.
 - **Exit**: Press the `Esc` key to exit the game.
 
+## Graphic representation of the image construction
+<img width="3898" height="448" alt="image" src="https://github.com/user-attachments/assets/4ddf8558-c81e-45fd-b75c-7bf75504704c" />
+
+<p align="left">Map Parsing</p>
+ <div align="right">
+<img width="3898" alt="image" src="https://github.com/user-attachments/assets/dabf24f9-fa27-4b1a-8f6e-294bd3e9928b" />
+
+<p align="left">Initialization</p>
+ <div align="right">
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/029b6a5a-8170-465f-8ee0-b12ff8dbc95e" />
+
+
+<p align="left">Graphic simulation</p>
+ <div align="right">
+<img width="480" alt="image" src="https://github.com/user-attachments/assets/ce4099ad-c6d8-4c08-ac37-5fe1a5e54511" />
+
+ <div align="left">
+
 ## Technologies Used
 
 - **C**: The main programming language for building the 3D engine.
